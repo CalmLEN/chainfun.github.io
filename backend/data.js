@@ -21,6 +21,7 @@ const majorCategories = [
     { code: 'COLLAB_GAIDEN', name: 'コラボ外伝'},
     { code: 'FREE_QUEST', name: 'フリークエスト'},
     { code: 'CHARACTER_QUEST', name: 'キャラクエ'},
+    { code: 'RADIO', name: 'ちぇんらじ'},
     { code: 'OTHER', name: 'その他'}
 ];
 
@@ -46,5 +47,6 @@ const categoryMapping = {
     'COLLAB_GAIDEN': 19,
     'FREE_QUEST': 20,
     'CHARACTER_QUEST': 21,
+    'RADIO':22,
     'OTHER': 99
 };
